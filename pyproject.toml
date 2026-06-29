@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-commit"
+version = "0.1.0"
+description = "Generate a git commit message from your staged diff using an LLM. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "dimaad5017-dotcom", email = "dima.a.d.5017@gmail.com" }]
+keywords = ["git", "commit", "llm", "ai", "cli", "conventional-commits", "openai"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Topic :: Software Development :: Version Control :: Git",
+]
+
+[project.urls]
+Homepage = "https://github.com/dimaad5017-dotcom/ai-commit"
+
+[project.scripts]
+ai-commit = "ai_commit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ai_commit*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py38"

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="14">
+  <rect width="720" height="260" rx="10" fill="#0d1117"/>
+  <rect width="720" height="34" rx="10" fill="#161b22"/>
+  <rect y="24" width="720" height="10" fill="#161b22"/>
+  <circle cx="20" cy="17" r="6" fill="#ff5f56"/>
+  <circle cx="40" cy="17" r="6" fill="#ffbd2e"/>
+  <circle cx="60" cy="17" r="6" fill="#27c93f"/>
+  <text x="360" y="21" fill="#6e7681" text-anchor="middle" font-size="12">ai-commit</text>
+
+  <text x="20" y="66" fill="#7ee787">$</text>
+  <text x="38" y="66" fill="#c9d1d9">git add -p</text>
+
+  <text x="20" y="92" fill="#7ee787">$</text>
+  <text x="38" y="92" fill="#c9d1d9">ai-commit</text>
+
+  <text x="20" y="124" fill="#58a6ff" font-weight="700">feat(auth): refresh access token on 401</text>
+
+  <text x="20" y="152" fill="#c9d1d9">Retry the request once after silently refreshing the</text>
+  <text x="20" y="172" fill="#c9d1d9">token, so an expired session no longer logs the user out.</text>
+
+  <text x="20" y="204" fill="#7ee787">$</text>
+  <text x="38" y="204" fill="#c9d1d9">ai-commit -c</text>
+  <text x="20" y="228" fill="#8b949e">  # same message, committed for you</text>
+</svg>
